@@ -8,13 +8,13 @@ Copy photos and videos from an Android phone to your own computer over the home 
 
 ## Download
 
-| System | File |
+| System | Where |
 |---|---|
-| Windows 10 and 11 | [Photos-to-PC-1.5.2-windows-x64.exe](https://github.com/nilsenj/photos-to-pc/releases/download/v1.5.2/Photos-to-PC-1.5.2-windows-x64.exe) |
+| Windows 10 and 11 | [Microsoft Store](https://apps.microsoft.com/detail/9PM2H1N4NLXP) |
 | Ubuntu 22.04 or newer | [foto-na-pk_1.5.2_amd64.deb](https://github.com/nilsenj/photos-to-pc/releases/download/v1.5.2/foto-na-pk_1.5.2_amd64.deb) |
 | Android 11 or newer | Being prepared for Google Play |
 
-**Windows:** the app is not signed yet, so Windows may show a warning. Choose “More info”, then “Run anyway”, and allow network access when asked.
+**Windows:** install the app from Microsoft Store, which also keeps it up to date. If Windows asks about the network, allow access.
 
 **Ubuntu:** `sudo apt install ./foto-na-pk_1.5.2_amd64.deb`. If you use the ufw firewall, also run `sudo ufw allow "Photos to PC"`.
 
